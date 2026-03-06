@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Brandsob</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../index foler/base.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER -->
+    <header class="main-header">
+        <div class="logo">
+            <a href="../index.html">Brand<span class="logo-highlight">sob.</span></a>
+        </div>
+        <div class="header-middle">
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../portfolio/index.html">Portfolio</a></li>
+                    <li><a href="../team/index.html">Team</a></li>
+                    <li><a href="index.html" class="active">Services</a></li>
+                    <li><a href="../contact/index.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="header-right">
+            <a href="#" class="cta-button">Start Projects &rarr;</a>
+            <button class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <nav class="mobile-nav">
+        <a href="../index.html">Home</a>
+        <a href="../portfolio/index.html">Portfolio</a>
+        <a href="../team/index.html">Team</a>
+        <a href="index.html" class="active">Services</a>
+        <a href="../contact/index.html">Contact</a>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="services-hero">
+            <div class="services-hero-content">
+                <h1>Our Services</h1>
+                <p>We provide comprehensive digital solutions to help your brand stand out in the competitive market.</p>
+            </div>
+        </section>
+
+        <!-- Premium Services Grid -->
+        <section class="services-section" id="services">
+            <div class="services-grid">
+                <!-- Branding Card -->
+                <div class="service-card" data-service="branding" id="branding">
+                    <div class="service-icon-wrapper">
+                        <div class="service-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="service-number">01</div>
+                    </div>
+                    <h3>Branding</h3>
+                    <p>Create a unique identity that resonates with your audience. We design logos, brand guidelines, and visual systems that make your brand memorable.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Logo Design</li>
+                        <li><i class="fas fa-check"></i> Brand Guidelines</li>
+                        <li><i class="fas fa-check"></i> Visual Identity</li>
+                    </ul>
+                    <a href="#" class="service-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Social Media Card -->
+                <div class="service-card" data-service="social" id="social">
+                    <div class="service-icon-wrapper">
+                        <div class="service-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <div class="service-number">02</div>
+                    </div>
+                    <h3>Social Media Management</h3>
+                    <p>Build your online presence with strategic social media management. We create content that engages and grows your audience.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Content Strategy</li>
+                        <li><i class="fas fa-check"></i> Post Management</li>
+                        <li><i class="fas fa-check"></i> Analytics & Growth</li>
+                    </ul>
+                    <a href="#" class="service-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Web Design Card -->
+                <div class="service-card" data-service="web" id="web">
+                    <div class="service-icon-wrapper">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="service-number">03</div>
+                    </div>
+                    <h3>Web Design</h3>
+                    <p>Beautiful, responsive websites that convert visitors into customers. We design with user experience and performance in mind.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> UI/UX Optimization</li>
+                        <li><i class="fas fa-check"></i> SEO Friendly</li>
+                    </ul>
+                    <a href="#" class="service-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Brand Shots Card -->
+                <div class="service-card" data-service="photo" id="photo">
+                    <div class="service-icon-wrapper">
+                        <div class="service-icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="service-number">04</div>
+                    </div>
+                    <h3>Brand Shoot</h3>
+                    <p>Professional photography that tells your brand story. From product shots to corporate events, we capture it all.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Product Photography</li>
+                        <li><i class="fas fa-check"></i> Ecommerce </li>
+                        <li><i class="fas fa-check"></i> Portrait Sessions</li>
+                    </ul>
+                    <a href="#" class="service-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Seo Card -->
+                <div class="service-card" data-service="video">
+                    <div class="service-icon-wrapper">
+                        <div class="service-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <div class="service-number">05</div>
+                    </div>
+                    <h3>SEO - Search Engine Optimization</h3>
+                    <p>Compelling video content that engages your audience. From promotional videos to documentaries, we bring your vision to life.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Promotional Videos</li>
+                        <li><i class="fas fa-check"></i> Event Coverage</li>
+                        <li><i class="fas fa-check"></i> Motion Graphics</li>
+                    </ul>
+                    <a href="#" class="service-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Digital Marketing Card -->
+                <div class="service-card" data-service="content">
+                    <div class="service-icon-wrapper">
+                        <div class="service-icon">
+                            <i class="fas fa-pen-nib"></i>
+                        </div>
+                        <div class="service-number">06</div>
+                    </div>
+                    <h3>Digital Marketing </h3>
+                    <p>Strategic digital marketing solutions that grow your brand, increase visibility, and drive real results. We combine creativity, data, and smart marketing strategies to attract the right audience and convert them into loyal customers.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Brand Positioning  </li>
+                        <li><i class="fas fa-check"></i> Audience Targeting</li>
+                        <li><i class="fas fa-check"></i> Marketing Automation</li>
+                    </ul>
+                    <a href="#" class="service-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="services-cta">
+            <div class="cta-content">
+                <h2>Ready to Start Your Project?</h2>
+                <p>Let's collaborate and create something amazing together.</p>
+                <a href="../contact/index.html" class="cta-btn-large">Get In Touch <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 9. FOOTER -->
+    <footer class="main-footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4 class="footer-title">Pages</h4>
+                <div class="footer-links-row">
+                    <a href="../index.html">Home</a>
+                    <a href="index.html">Services</a>
+                    <a href="../portfolio/index.html">Portfolio</a>
+                    <a href="../team/index.html">Team</a>
+                </div>
+                <div class="footer-links-row">
+                    <a href="../contact/index.html">Contact</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4 class="footer-title">Services</h4>
+                <div class="footer-links-row">
+                    <a href="index.html#branding">Logo & Branding</a>
+                    <a href="index.html#web">Website Design</a>
+                </div>
+                <div class="footer-links-row">
+                    <a href="index.html#social">Social Media</a>
+                    <a href="index.html#photo">Photography</a>
+                </div>
+            </div>
+            
+            <div class="footer-section social-section">
+                <h4 class="footer-title">Stay Connected</h4>
+                <p class="footer-description">Follow us on social media for updates and inspiration.</p>
+                    <div class="social-icons-row">
+                        <a href="https://wa.me/3488369441" target="_blank" rel="noopener noreferrer" class="social-icon-box"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.facebook.com/brandsob.solution" target="_blank" rel="noopener noreferrer" class="social-icon-box"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/brandsob.solution/" target="_blank" rel="noopener noreferrer" class="social-icon-box"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="social-icon-box"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                <a href="#home" class="back-to-top">↑ Back to Top</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; Copyright 2025 Brandsob - All Rights Reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>

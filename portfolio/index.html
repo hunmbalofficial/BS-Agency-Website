@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Brandsob</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../index foler/base.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER -->
+    <header class="main-header">
+        <div class="logo">
+            <a href="../index.html">Brand<span class="logo-highlight">sob.</span></a>
+        </div>
+        <div class="header-middle">
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="index.html" class="active">Portfolio</a></li>
+                    <li><a href="../team/index.html">Team</a></li>
+                    <li><a href="../services/index.html">Services</a></li>
+                    <li><a href="../contact/index.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="header-right">
+            <a href="#" class="cta-button">Start Projects &rarr;</a>
+            <button class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <nav class="mobile-nav">
+        <a href="../index.html">Home</a>
+        <a href="index.html" class="active">Portfolio</a>
+        <a href="../team/index.html">Team</a>
+        <a href="../services/index.html">Services</a>
+        <a href="../contact/index.html">Contact</a>
+    </nav>
+
+    <main>
+        <!-- Portfolio Hero Section -->
+        <section class="portfolio-hero">
+            <div class="portfolio-hero-content">
+                <h1>Our Portfolio</h1>
+                <p>Discover our creative work and see how we've helped brands transform their digital presence</p>
+            </div>
+        </section>
+
+        <!-- 3. PORTFOLIO SECTION -->
+        <section class="portfolio-section" id="portfolio">
+            <div class="portfolio-grid">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-image-wrapper">
+                        <img src="https://placehold.co/600x400/0a0a0a/5aaee0?text=DEENFORCE" alt="Deenforce project">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="category-tag">Branding</span>
+                                <h3>DEENFORCE</h3>
+                                <p>Complete brand identity design including logo, color palette, and brand guidelines</p>
+                                <button class="view-project-btn" data-project="deenforce">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-image-wrapper">
+                        <img src="https://placehold.co/600x400/1a1a1a/5aaee0?text=VEZENRA" alt="Vezenra project">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="category-tag">Branding</span>
+                                <h3>VEZENRA</h3>
+                                <p>Luxury brand design with premium visual identity and packaging</p>
+                                <button class="view-project-btn" data-project="vezenra">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image-wrapper">
+                        <img src="https://placehold.co/600x400/0d0d0d/5aaee0?text=PLANB" alt="PlanB project">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="category-tag">Web Design</span>
+                                <h3>PLANB</h3>
+                                <p>Modern e-commerce website with seamless user experience</p>
+                                <button class="view-project-btn" data-project="planb">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item" data-category="social">
+                    <div class="portfolio-image-wrapper">
+                        <img src="https://placehold.co/600x400/151515/5aaee0?text=Social+Campaign" alt="Social Media Campaign">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="category-tag">Social Media</span>
+                                <h3>Social Campaign</h3>
+                                <p>Strategic social media campaign with engaging content</p>
+                                <button class="view-project-btn" data-project="social">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item" data-category="video">
+                    <div class="portfolio-image-wrapper">
+                        <img src="https://placehold.co/600x400/111111/5aaee0?text=Video+Production" alt="Video Ad">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="category-tag">Video Editing</span>
+                                <h3>Corporate Video</h3>
+                                <p>Professional video production with motion graphics</p>
+                                <button class="view-project-btn" data-project="video">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image-wrapper">
+                        <img src="https://placehold.co/600x400/181818/5aaee0?text=E-commerce" alt="E-commerce site">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="category-tag">Web Design</span>
+                                <h3>E-commerce Site</h3>
+                                <p>Full-featured online store with modern UI/UX design</p>
+                                <button class="view-project-btn" data-project="ecommerce">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 7 -->
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-image-wrapper">
+                        <img src="https://placehold.co/600x400/0f0f0f/5aaee0?text=Tech+Startup" alt="Tech Startup Branding">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="category-tag">Branding</span>
+                                <h3>Tech Startup</h3>
+                                <p>Minimalist brand identity for innovative tech company</p>
+                                <button class="view-project-btn" data-project="tech">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 8 -->
+                <div class="portfolio-item" data-category="social">
+                    <div class="portfolio-image-wrapper">
+                        <img src="https://placehold.co/600x400/1c1c1c/5aaee0?text=Instagram+Growth" alt="Instagram Growth">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="category-tag">Social Media</span>
+                                <h3>Instagram Growth</h3>
+                                <p>Organic growth strategy with viral content creation</p>
+                                <button class="view-project-btn" data-project="instagram">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 9 -->
+                <div class="portfolio-item" data-category="video">
+                    <div class="portfolio-image-wrapper">
+                        <img src="https://placehold.co/600x400/131313/5aaee0?text=Product+Video" alt="Product Video">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-overlay-content">
+                                <span class="category-tag">Video Editing</span>
+                                <h3>Product Showcase</h3>
+                                <p>Cinematic product video with 3D animations</p>
+                                <button class="view-project-btn" data-project="product">
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center portfolio-cta">
+                <a href="../contact/index.html" class="cta-btn-large">Start Your Project <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="portfolio-stats">
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">25+</div>
+                    <div class="stat-label">Awards Won</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">5+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 9. FOOTER -->
+    <footer class="main-footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4 class="footer-title">Pages</h4>
+                <div class="footer-links-row">
+                    <a href="../index.html">Home</a>
+                    <a href="../services/index.html">Services</a>
+                    <a href="index.html">Portfolio</a>
+                    <a href="../team/index.html">Team</a>
+                </div>
+                <div class="footer-links-row">
+                    <a href="../contact/index.html">Contact</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4 class="footer-title">Services</h4>
+                <div class="footer-links-row">
+                    <a href="../services/index.html#branding">Logo & Branding</a>
+                    <a href="../services/index.html#web">Website Design</a>
+                </div>
+                <div class="footer-links-row">
+                    <a href="../services/index.html#social">Social Media</a>
+                    <a href="../services/index.html#photo">Photography</a>
+                </div>
+            </div>
+            
+            <div class="footer-section social-section">
+                <h4 class="footer-title">Stay Connected</h4>
+                <p class="footer-description">Follow us on social media for updates and inspiration.</p>
+                    <div class="social-icons-row">
+                        <a href="https://wa.me/3488369441" target="_blank" rel="noopener noreferrer" class="social-icon-box"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.facebook.com/brandsob.solution" target="_blank" rel="noopener noreferrer" class="social-icon-box"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/brandsob.solution/" target="_blank" rel="noopener noreferrer" class="social-icon-box"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="social-icon-box"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                <a href="#home" class="back-to-top">↑ Back to Top</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; Copyright 2025 Brandsob - All Rights Reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="project-modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <h2 id="modalTitle">Project Title</h2>
+                <p id="modalDescription">Project description goes here...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- GSAP Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/Flip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
